@@ -71,4 +71,4 @@
 邮箱：sxq@reachyou.cn
 
 ## 📸 截图预览
-![宠托师-个人中心](http://images.s10.reizmedia.com/gitee/chongwu/1/%E5%AE%A0%E6%89%98%E5%B8%88-%E4%B8%AA%E4%BA%BA%E4%B8%AD%E5%BF%83.png)
+![宠托师-个人中心](http://images.s10.reizmedia.com/gitee/chongwu/1/me.png)
