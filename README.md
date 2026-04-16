@@ -71,7 +71,7 @@
 邮箱：sxq@reachyou.cn
 
 代码以及系统试用体验咨询：
-![微信客服](./images/wxkf.png)
+![微信客服](./images/kefu.png)
 
 ## 📸 截图预览
 ![宠托师](./images/cts.png)
